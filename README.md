@@ -1,0 +1,2 @@
+# data-engineering-portfolio
+Here are my practices as a data engineer. You can track my progress or collaborate if you want. Any tips and tricks are welcome.
