@@ -142,6 +142,8 @@ Each significant feature or improvement will be implemented in a separate Git br
 
 The repository will document not only the final implementation but also important technical decisions, performance measurements, migration strategies, and lessons learned.
 
+I hope to learn a lot.
+
 ---
 
 **Project status:** Planning / Initial development  
